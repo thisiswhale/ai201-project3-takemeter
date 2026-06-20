@@ -1,0 +1,13 @@
+{
+  "baseline_accuracy": 0.7576,
+  "finetuned_accuracy": 0.4242,
+  "improvement": -0.3333,
+  "test_set_size": 33,
+  "label_map": {
+    "meme": 0,
+    "fan_content": 1,
+    "question_or_request": 2,
+    "discussion": 3
+  },
+  "model": "distilbert-base-uncased"
+}
